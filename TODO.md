@@ -1,0 +1,22 @@
+# TODO
+
+- [x] Initialize project structure and configuration files
+- [x] Backend: Create models for User and Transaction
+- [x] Backend: Implement JWT authentication middleware
+- [x] Backend: Create routes for authentication, payment, and transactions
+- [x] Backend: Implement controllers for API endpoints
+- [x] Backend: Integrate Razorpay for payment processing
+- [x] Backend: Implement NLP service for voice command processing
+- [x] Frontend: Create pages for Landing, Signup, Login, Dashboard, and Transactions
+- [x] Frontend: Implement components for navigation, voice commands, and transaction display
+- [x] Frontend: Set up context for authentication and state management
+- [x] Frontend: Implement speech recognition and synthesis using the Web Speech API
+- [x] Frontend: Integrate with backend APIs for data fetching and actions
+- [ ] Add Google OAuth login
+- [ ] Implement a notification system
+- [ ] Simulate a wallet balance
+- [ ] Add more robust error handling
+- [ ] Add more accessibility features
+- [ ] Write tests
+- [ ] Improve UI/UX
+- [x] End-to-end testing and accessibility audit (manual for now)
